@@ -19,8 +19,10 @@ Here are some notes on getting the mod working with Linux.
 * [sdl_controller_code](https://github.com/Bytewerk/gta2-hackers-remix/tree/master/gamepad_glue/sdl_controller_code) (maybe it works better when compiled natively for Linux?) XBox360 Gamepad support isn't that great on Linux altogether.
 
 # Random notes
-* Ping seems to be better on wine (>20 on Windows, 9 on Linux)
+* Ping seems to be better on wine?
 * Network stuff seems to launch faster
+* Shutdown doesn't work well
+* In one case a reboot was required, before hosting a network game worked again o_O
 
 # Different approaches
 We could reimplement parts of the mod to work directly with the X server (or wayland in the future?) and start completely seperated wine prefixes. Maybe that way the sound problem will be solved? However, getting the normal version to work with wine would be the better approach, as Wine is needed for GTA2.exe anyway.
