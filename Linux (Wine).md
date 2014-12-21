@@ -17,6 +17,7 @@ Here are some notes on getting the mod working with Linux.
 * Sound is gone as soon as the windows are merged! (0.2.0)
 * At least with 0.3.0 sound works, when not merging windows. that is okay, because with wine we can run all wine processes in one window!
 * [sdl_controller_code](https://github.com/Bytewerk/gta2-hackers-remix/tree/master/gamepad_glue/sdl_controller_code) (maybe it works better when compiled natively for Linux?) XBox360 Gamepad support isn't that great on Linux altogether.
+* Shutting the mod down properly, but you can kill the script in the terminal. We probably can work around this with some shell magic
 
 # Random notes
 * Ping seems to be better on wine?
