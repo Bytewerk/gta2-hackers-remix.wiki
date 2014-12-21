@@ -6,7 +6,7 @@ Here are some notes on getting the mod working with Linux.
 * make sure that you have 32bit alsa libs installed for sound
 
 # Running the whole mod in Wine
-## [0.2.0-splitscreen_mod](https://github.com/Bytewerk/gta2-hackers-remix/releases/tag/0.2.0-splitscreen_mod)
+## [0.3.0-splitscreen_mod](https://github.com/Bytewerk/gta2-hackers-remix/releases/tag/0.3.0-splitscreen_mod)
 
 ### What works
 * G2HR Alpha GUI
@@ -14,7 +14,7 @@ Here are some notes on getting the mod working with Linux.
 * [proxy_dll](https://github.com/Bytewerk/gta2-hackers-remix/tree/master/gamepad_glue/proxy_dll) with TCP server
 
 ### What doesn't
-* Sound is gone as soon as the windows are merged!
+* Sound is gone as soon as the windows are merged! (0.2.0)
 * At least with 0.3.0 sound works, when not merging windows. that is okay, because with wine we can run all wine processes in one window!
 * [sdl_controller_code](https://github.com/Bytewerk/gta2-hackers-remix/tree/master/gamepad_glue/sdl_controller_code) (maybe it works better when compiled natively for Linux?) XBox360 Gamepad support isn't that great on Linux altogether.
 
