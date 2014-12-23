@@ -12,11 +12,11 @@ Here are some notes on getting the mod working with Linux. Also have a look at [
 * G2HR Alpha GUI
 * Merging windows
 * [proxy_dll](https://github.com/Bytewerk/gta2-hackers-remix/tree/master/gamepad_glue/proxy_dll) with TCP server
+* [sdl_controller_code](https://github.com/Bytewerk/gta2-hackers-remix/tree/master/gamepad_glue/sdl_controller_code), when compiled natively for linux (it should even be possible to call this from within AutoIt3, so we'll probably do that in the next release)
 
 ### What doesn't
 * Sound is gone as soon as the windows are merged! (0.2.0)
 * At least with 0.3.0 sound works, when not merging windows. that is okay, because with wine we can run all wine processes in one window!
-* [sdl_controller_code](https://github.com/Bytewerk/gta2-hackers-remix/tree/master/gamepad_glue/sdl_controller_code) (maybe it works better when compiled natively for Linux?) XBox360 Gamepad support isn't that great on Linux altogether -- wait, let's try [this first](http://wiki.libsdl.org/SDL_GameControllerAddMappingsFromFile)
 * Shutting the mod down properly, but you can kill the script in the terminal. We probably can work around this with some shell magic
 
 # Random notes
