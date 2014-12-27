@@ -14,3 +14,8 @@ All numbers that don't start with `0x` are decimal.
 * perform edge detection on the address in the `proxy_dll`
 * when the value changes, write `0x00` there (-> circumvent the issue that it doesn't always go back to `12`)
 * we'll need to put a sane timeout on each new rumble effect, in case the game doesn't clean it up by itself
+
+### Additional rumble
+* When you get wasted
+* Always rumble when you hold down the attack button, got enough ammo and fire the machine gun (rumble byte only rumbles at the start)
+* When you run opponents over
