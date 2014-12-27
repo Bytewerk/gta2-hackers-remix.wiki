@@ -13,4 +13,4 @@ All numbers that don't start with `0x` are decimal.
 ## Idea for rumble implementation
 * perform edge detection on the address in the `proxy_dll`
 * when the value changes, write `0x00` there (-> circumvent the issue that it doesn't always go back to `12`)
-* 
+* we'll need to put a sane timeout on each new rumble effect, in case the game doesn't clean it up by itself
