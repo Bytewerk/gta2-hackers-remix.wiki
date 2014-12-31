@@ -9,6 +9,10 @@ All numbers that don't start with `0x` are decimal.
 * Firing a handgun: increases to `13`, then back to `12`
 * Firing a rocket launcher at a target that is directly in front of the player: increases up to 30!
 * value doesn't increase when running other players over with cars (but we should be able to detect this via "is user in car" + score delta)
+* value also increases when other players (bots or opponents in splitscren!) are shooting! This isn't good when the opponents are somewhere else on the screen, but you 'feel' their shots.
+* value always increases when dragging someone out of a car
+* value doesn't increase when getting wasted (this would be nice!)
+* value doesn't increase when running enemies over (would also be nice)
 
 ## Idea for rumble implementation
 * perform edge detection on the address in the `proxy_dll`
