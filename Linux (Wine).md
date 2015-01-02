@@ -13,6 +13,7 @@ Here are some notes on getting the mod working with Linux. Also have a look at [
 * Merging windows
 * [proxy_dll](https://github.com/Bytewerk/gta2-hackers-remix/tree/master/gamepad_glue/proxy_dll) with TCP server
 * [sdl_controller_code](https://github.com/Bytewerk/gta2-hackers-remix/tree/master/gamepad_glue/sdl_controller_code), when compiled natively for linux (it should even be possible to call this from within AutoIt3, so we'll probably do that in the next release)
+* Tested with the OSS radeon driver
 
 ### What doesn't
 * Sound is gone as soon as the windows are merged! (0.2.0)
