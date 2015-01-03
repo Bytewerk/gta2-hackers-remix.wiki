@@ -13,7 +13,7 @@ All numbers that don't start with `0x` are decimal.
 * value always increases when dragging someone out of a car
 * value doesn't increase when getting wasted (this would be nice!)
 * value doesn't increase when running enemies over (would also be nice)
-* **in multiplayer, this byte increases when other players fire guns off-screen!**
+* **in multiplayer, this byte also increases when other players fire guns off-screen!** I guess that this was actually the (unfinished?) rumble code for GTA2 on consoles, because there was no multiplayer mode anyway.
 
 ## Idea for rumble implementation
 * perform edge detection on the address in the `proxy_dll`
