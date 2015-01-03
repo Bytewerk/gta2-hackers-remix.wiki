@@ -21,6 +21,7 @@ All numbers that don't start with `0x` are decimal.
 * we'll need to put a sane timeout on each new rumble effect, in case the game doesn't clean it up by itself
 
 ### Additional rumble
+Events that this byte does not cover, but would be great to have force feedback for:
 * Game starts
 * When you get wasted
 * Always rumble when you hold down the attack button, got enough ammo and fire the machine gun (rumble byte only rumbles at the start)
