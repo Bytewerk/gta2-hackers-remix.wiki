@@ -1,7 +1,7 @@
 Here's an incomplete list of OSS projects that we might be able to borrow some code from.
 
 ### Useful stuff
-* Loading images from the original game data for the menu (fonts!)
+* Loading images from the original game data for the new awesome fullscreen SDL menu (fonts!), that can be controlled with a gamepad
 * Creating a great map selection menu with preview images / live renderings? of the maps :>
 
 ### OSS Projects
