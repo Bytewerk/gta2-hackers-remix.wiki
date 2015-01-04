@@ -8,7 +8,7 @@ The alpha versions work stable in their limited proof-of-concept like feature se
 
 ## new components
 #### native (SDL2, C)
-To get proper controller support on Linux, the SDL controller code must run natively. In the new design, this will become the `native` component, that also talks to all other components below (via TCP sockets).
+To get proper controller support on Windows *and* Linux, the SDL controller code must run natively. In the new design, this will become the `native` component, that also talks to all other components below (via TCP sockets).
 #### menu (SDL2, C)
 Fullscreen menu with controller support. It will only be provided as `win32` executable, so it can run in the same Wine virtual desktop on Linux.
 #### injected (C++)
