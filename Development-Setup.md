@@ -1,3 +1,4 @@
+# Development Setup
 This mod uses a total of three IDEs for different purposes. This page describes how to get all of them up and running, so you can start hacking immediatelly.
 
 ### Common Setup Steps
@@ -10,6 +11,19 @@ No matter what part of the mod you'll be developing, it is necessary that you do
 ### Code::Blocks with SDL2
 #### Why?
 #### Setup
+* [Download Code::Blocks](http://www.codeblocks.org/downloads/26#windows) (the one that has MinGW included) and install it
+* [Download SDL2](http://libsdl.org/download-2.0.php) development libraries for MinGWx32
+* [Download SDL2_net](http://www.libsdl.org/projects/SDL_net/) *for 32-bit Windows*
+* [Download the latest project files](https://github.com/Bytewerk/gta2-hackers-remix/releases/tag/0.0.3-IDE-projects)
+* Extract the `bin`, `include`, `lib` and `share` folders from the SDL2 and SDL2_net archives to `%Pogram Files%/Codeblocks/MinGW/` (merge existing folders)
+* open the project
+* start hacking
+
+##### Fix SDL 2.0.3
+You'll probably get the error `winapifamily.h: No such file or directory`, when you try to compile.
+This is a bug in the mentioned SDL version, [here's the fix.](http://stackoverflow.com/a/22600114)
+
+
 
 ### AutoIt3
 #### Why?
@@ -25,3 +39,5 @@ To make this mod happen, we need to set up and control (that is, automating GUI 
 ### Visual Studio 2013
 #### Why?
 #### Setup
+Import the latest project files (which you got by following the common steps above) with the *freeware-unless-you-got-a-bigass-company* [Visual Studio 2013 Community Edition](http://www.visualstudio.com/news/vs2013-community-vs).
+If you already have the 2010 version installed, you can use the older project files from [here](https://github.com/Bytewerk/gta2-hackers-remix/releases/tag/0.0.1-proxy_dll).
