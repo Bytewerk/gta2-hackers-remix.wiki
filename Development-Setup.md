@@ -10,7 +10,10 @@ No matter what part of the mod you'll be developing, it is necessary that you do
 
 
 ### Code::Blocks with SDL2
-*Works sort-of with wine, but you should use the supplied `Makefile` instead!*
+*Sort-of works with wine, but you should use the supplied `Makefile` instead!*
+#### Why?
+Why Code::Blocks instead of Visual C++? Because it is OSS, has less bloat and ships a working MinGW toolchain. Code that compiles with MinGW should also work with GCC on Linux. And SDL provides a really nice, crossplatform abstraction for game controllers and video stuff.
+
 #### Setup
 * [Download Code::Blocks](http://www.codeblocks.org/downloads/26#windows) (the one that has MinGW included) and install it
 * [Download SDL2](http://libsdl.org/download-2.0.php) development libraries for MinGWx32
@@ -26,7 +29,7 @@ This is a bug in the mentioned SDL version, [here's the fix.](http://stackoverfl
 
 
 ### AutoIt3
-*Work with Wine except for the advanced SciTE.*
+*Works with Wine except for the advanced SciTE.*
 #### Why?
 To make this mod happen, we need to set up and control (that is, automating GUI clicking) the network lobby of up to 6 instances of GTA2.exe in the background. We also need to change the GTA2 registry entries and do lots of other Windows-API-spcific stuff to merge all GTA2 windows into one big window.
 
