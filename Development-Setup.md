@@ -6,7 +6,7 @@ No matter what part of the mod you'll be developing, it is necessary that you do
 * Install `git` on Linux or [Github for Windows](http://windows.github.com/)
 * Clone the source code:
 `git clone https://github.com/Bytewerk/gta2-hackers-remix.git`
-* For the non-AutoIt3 parts you'll need the latest IDE [project files](https://github.com/Bytewerk/gta2-hackers-remix/releases/tag/0.0.3-IDE-projects). Merge these project files with the git source tree that you have downloaded and do *not* overwrite the source code files from git. Because then you wouldn't have the latest ones.
+* For the non-AutoIt3 parts you'll need the latest IDE [project files](https://github.com/Bytewerk/gta2-hackers-remix/releases/tag/0.0.3-IDE-projects). Merge these with the git source tree that you have downloaded and do *not* overwrite the source code files from git. Because then you wouldn't have the latest ones.
 
 
 ### Code::Blocks with SDL2
