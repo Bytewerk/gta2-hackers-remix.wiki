@@ -1,5 +1,5 @@
 # Development Setup
-This mod uses a total of three IDEs for different purposes. This page describes how to get all of them up and running, so you can start hacking immediatelly.
+This mod uses a total of three IDEs for different purposes! This page describes how to get all of them up and running, so you can start hacking immediatelly.
 
 ### Common Setup Steps
 No matter what part of the mod you'll be developing, it is necessary that you do this first:
@@ -10,7 +10,7 @@ No matter what part of the mod you'll be developing, it is necessary that you do
 
 
 ### Code::Blocks with SDL2
-#### Why?
+*Works sort-of with wine, but you should use the supplied `Makefile` instead!*
 #### Setup
 * [Download Code::Blocks](http://www.codeblocks.org/downloads/26#windows) (the one that has MinGW included) and install it
 * [Download SDL2](http://libsdl.org/download-2.0.php) development libraries for MinGWx32
@@ -26,6 +26,7 @@ This is a bug in the mentioned SDL version, [here's the fix.](http://stackoverfl
 
 
 ### AutoIt3
+*Work with Wine except for the advanced SciTE.*
 #### Why?
 To make this mod happen, we need to set up and control (that is, automating GUI clicking) the network lobby of up to 6 instances of GTA2.exe in the background. We also need to change the GTA2 registry entries and do lots of other Windows-API-spcific stuff to merge all GTA2 windows into one big window.
 
@@ -37,7 +38,7 @@ To make this mod happen, we need to set up and control (that is, automating GUI 
 * Start `splitscreen_mod.au3` / `meta.au3` (post-alpha branch) to run the mod (or press `F5` when the file is open)
 
 ### Visual Studio 2013
-#### Why?
+*Not tested with Wine.*
 #### Setup
 Import the latest project files (which you got by following the common steps above) with the *freeware-unless-you-got-a-bigass-company* [Visual Studio 2013 Community Edition](http://www.visualstudio.com/news/vs2013-community-vs).
 If you already have the 2010 version installed, you can use the older project files from [here](https://github.com/Bytewerk/gta2-hackers-remix/releases/tag/0.0.1-proxy_dll).
