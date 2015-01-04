@@ -6,6 +6,7 @@ No matter what part of the mod you'll be developing, it is necessary that you do
 * Install `git` on Linux or [Github for Windows](http://windows.github.com/)
 * Clone the source code:
 `git clone https://github.com/Bytewerk/gta2-hackers-remix.git`
+* For the non-AutoIt3 parts you'll need the latest IDE [project files](https://github.com/Bytewerk/gta2-hackers-remix/releases/tag/0.0.3-IDE-projects). Merge these project files with the git source tree that you have downloaded and do *not* overwrite the source code files from git. Because then you wouldn't have the latest ones.
 
 
 ### Code::Blocks with SDL2
@@ -14,9 +15,8 @@ No matter what part of the mod you'll be developing, it is necessary that you do
 * [Download Code::Blocks](http://www.codeblocks.org/downloads/26#windows) (the one that has MinGW included) and install it
 * [Download SDL2](http://libsdl.org/download-2.0.php) development libraries for MinGWx32
 * [Download SDL2_net](http://www.libsdl.org/projects/SDL_net/) *for 32-bit Windows*
-* [Download the latest project files](https://github.com/Bytewerk/gta2-hackers-remix/releases/tag/0.0.3-IDE-projects)
 * Extract the `bin`, `include`, `lib` and `share` folders from the SDL2 and SDL2_net archives to `%Pogram Files%/Codeblocks/MinGW/` (merge existing folders)
-* open the project
+* open the project that you have downloaded earlier (see common steps)
 * start hacking
 
 ##### Fix SDL 2.0.3
