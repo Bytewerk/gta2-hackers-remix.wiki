@@ -6,12 +6,12 @@ Here's a list of related OSS projects that we might be able to borrow some code 
 
 ### OSS Projects
 #### OpenGTA2 (aka OpenGBH)
-*BlackPhoenix' full remake of GTA2, on an entirely new engine, with new graphics and entirely different physics, but with a bigger feature set. Supports use of graphics created by the community, or importing them from the original game.*
+*blackphoenix' full remake of GTA2, on an entirely new engine, with new graphics and entirely different physics, but with a bigger feature set. Supports use of graphics created by the community, or importing them from the original game.*
 
 * C, C++, Lua
 * [dev blog](http://brain.wireos.com/?tag=opengta2) *worth reading, there's a link for older entries on the top left*
 * 2009-10: [has nice GTA2 **font rendering**](http://brain.wireos.com/?p=1647)
-* 2010-01: [fork,](https://github.com/u9oqcd4p/OpenGTA2) this looks promising because it actually has BlackPhoenix' source code with the fonts and everything in it!
+* 2010-01: [fork,](https://github.com/u9oqcd4p/OpenGTA2) this looks promising because it actually has blackphoenix' source code with the fonts and everything in it!
   * german commit messages
   * the fork author tried to get it working on Linux, but noticed later that it already had a `Makefile` included [(related commit message)] (https://github.com/u9oqcd4p/OpenGTA2/commit/f9ce7df13fac2b9d1d48e662637fe5bfd8f9993e). He might have added useful fixes for compiling on Linux, though.
   * includes an [extract script](https://github.com/u9oqcd4p/OpenGTA2/blob/master/gta2/unpack-gta2installer.sh) with both `MD5` and `SHA256` hashes of the official rockstar classic version!
