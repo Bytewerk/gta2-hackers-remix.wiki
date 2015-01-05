@@ -1,4 +1,4 @@
-Here's an incomplete list of OSS projects that we might be able to borrow some code from.
+Here's a list of related OSS projects that we might be able to borrow some code from.
 
 ### Useful stuff
 * Loading images from the original game data for the new awesome fullscreen SDL menu (fonts!), that can be controlled with a gamepad
@@ -10,6 +10,7 @@ Here's an incomplete list of OSS projects that we might be able to borrow some c
 * [development blog](http://brain.wireos.com/?tag=opengta2) *worth reading!*
 * 2009-10: [has nice GTA2 **font rendering**](http://brain.wireos.com/?p=1647)
 * 2010-01: [fork](https://github.com/u9oqcd4p/OpenGTA2) with `>70` commits to make it work on Linux. This looks promising!
+  * includes an [extract script](https://github.com/u9oqcd4p/OpenGTA2/blob/master/gta2/unpack-gta2installer.sh) with MD5 and SHA256 hashes of the official rockstar classic version!
 * 2010-05: [source analysis](https://www.openhub.net/p/opengta2) with a broken SVN link
 * 2011-09: [most recent source](http://dev.wireos.com/hg/opengbh/) - a full rewrite that doesn't contain the font code and only has `8` commits :-\
 
