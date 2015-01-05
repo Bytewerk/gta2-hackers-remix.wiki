@@ -13,7 +13,7 @@ Here's a list of related OSS projects that we might be able to borrow some code 
   * german commit messages
   * the fork author tried to get it working on Linux, but noticed later that it already had a `Makefile` included [(related commit message)] (https://github.com/u9oqcd4p/OpenGTA2/commit/f9ce7df13fac2b9d1d48e662637fe5bfd8f9993e). He might have added useful fixes for compiling on Linux, though.
   * includes an [extract script](https://github.com/u9oqcd4p/OpenGTA2/blob/master/gta2/unpack-gta2installer.sh) with both `MD5` and `SHA256` hashes of the official rockstar classic version!
-  * Font code is written in C++, not in C. Maybe it is worth rewriting it?
+  * font code is written in C++, not in C. Maybe it is worth rewriting it?
 * 2010-05: [source analysis](https://www.openhub.net/p/opengta2) with a broken SVN link
 * 2011-09: [most recent source](http://dev.wireos.com/hg/opengbh/) - a full rewrite that doesn't contain the font code and only has `8` commits :-\
 
