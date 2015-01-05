@@ -7,11 +7,11 @@ Here's an incomplete list of OSS projects that we might be able to borrow some c
 ### OSS Projects
 #### OpenGTA2 (aka OpenGBH)
 * C, C++
-* [blog](http://brain.wireos.com/?tag=opengta2) *worth reading!*
-* [has nice GTA2 font rendering implemented!](http://brain.wireos.com/?p=1647)
-* [source](http://dev.wireos.com/hg/opengbh/) of a full rewrite that sadly doesn't contain the font code and only has 8 commits :-\
-* [analysis of earlier source](https://www.openhub.net/p/opengta2) with a broken SVN link
-
+* [development blog](http://brain.wireos.com/?tag=opengta2) *worth reading!*
+* 2009-10: [has nice GTA2 **font rendering**](http://brain.wireos.com/?p=1647)
+* 2010-01: [fork](https://github.com/u9oqcd4p/OpenGTA2) with `>70` commits to make it work on Linux. This looks promising!
+* 2010-05: [source analysis](https://www.openhub.net/p/opengta2) with a broken SVN link
+* 2011-09: [most recent source](http://dev.wireos.com/hg/opengbh/) - a full rewrite that doesn't contain the font code and only has `8` commits :-\
 
 #### Others
 * [GTA2 Game Hunter](http://gtamp.com/forum/viewtopic.php?t=8)
