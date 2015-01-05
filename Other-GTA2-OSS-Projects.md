@@ -5,7 +5,7 @@ Here's an incomplete list of OSS projects that we might be able to borrow some c
 * Creating a great map selection menu with preview images / live renderings? of the maps :>
 
 ### OSS Projects
-* **[opengta2](http://brain.wireos.com/?tag=opengta2):** [(src)](https://www.openhub.net/p/opengta2) [really got far with fonts!](http://brain.wireos.com/?p=1647)
+* **[opengta2](http://brain.wireos.com/?tag=opengta2)** (aka opengbh): [nice font rendering](http://brain.wireos.com/?p=1647); [source code](http://dev.wireos.com/hg/opengbh/); the blog really is worth reading!
 * [GTA2 Game Hunter](http://gtamp.com/forum/viewtopic.php?t=8)
 * [gta2net](http://code.google.com/p/gta2net/)
 * [GTAMP Tools Collection](http://gtamp.com/gta2/tools/) - some of them are OSS
