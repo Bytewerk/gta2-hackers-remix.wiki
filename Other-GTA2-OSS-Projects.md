@@ -9,7 +9,7 @@ Here's an incomplete list of OSS projects that we might be able to borrow some c
 * C, C++
 * [blog](http://brain.wireos.com/?tag=opengta2) *worth reading!*
 * [has nice GTA2 font rendering implemented!](http://brain.wireos.com/?p=1647)
-* [src](http://dev.wireos.com/hg/opengbh/) of a full rewrite that sadly doesn't contain the font code?
+* [source](http://dev.wireos.com/hg/opengbh/) of a full rewrite that sadly doesn't contain the font code and only has 8 commits :-\
 * [analysis of earlier source](https://www.openhub.net/p/opengta2) with a broken SVN link
 
 
