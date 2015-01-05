@@ -6,8 +6,8 @@ Here's a list of related OSS projects that we might be able to borrow some code 
 
 ### OSS Projects
 #### OpenGTA2 (aka OpenGBH)
-* C, C++
-* [development blog](http://brain.wireos.com/?tag=opengta2) *worth reading!*
+* C, C++, Lua
+* [dev blog](http://brain.wireos.com/?tag=opengta2) *worth reading, there's a link for older entries on the top left*
 * 2009-10: [has nice GTA2 **font rendering**](http://brain.wireos.com/?p=1647)
 * 2010-01: [fork,](https://github.com/u9oqcd4p/OpenGTA2) this looks promising!
   * german commit messages
