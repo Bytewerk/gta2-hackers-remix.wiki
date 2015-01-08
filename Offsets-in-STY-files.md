@@ -1,6 +1,6 @@
 In G2HR we want to display the original fonts in our custom menu. To load such fonts, one needs to parse the fstyle.sty file chunk by chunk [(documentation)](http://gtamp.com/GTA2/gta2formats.zip). In order to verify that the chunk loader was working right, an offset table was generated.
 
-##### Offsets in fstyle.sty
+##### Chunk offsets in fstyle.sty
 ```
 Chunk: PPAL - Size: 0065536 - Delta: 0000006 - Offset: 0000006
 Chunk: SPRB - Size: 0000012 - Delta: 0065544 - Offset: 0065550
