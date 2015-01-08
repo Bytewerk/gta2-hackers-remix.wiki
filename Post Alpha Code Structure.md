@@ -12,6 +12,8 @@ To get proper controller support on Windows *and* Linux, the SDL controller code
 #### menu (SDL2, C, win32)
 Fullscreen menu with controller support. It will only be provided as `win32` executable, so it can run in the same Wine virtual desktop on Linux.
 
+SDL2 will create the menu window. It is possible to merge the GTA2 windows into that SDL2 window when the game starts, without even showing another window! It will just look like one application :)
+
 A new *menu API* that will have a similar design to the *injected API* will be necessary.
 #### injected (C++, win32)
 The `proxy_dll` code, that gets injected into all GTA2.exe instances.
