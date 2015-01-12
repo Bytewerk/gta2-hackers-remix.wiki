@@ -11,7 +11,7 @@ Here's a list of related OSS projects that we might be able to borrow some code 
 * C, C++, Lua
 * [dev blog](http://brain.wireos.com/?tag=opengta2) *worth reading, there's a link for older entries on the top left*
 * 2009-10: [has nice GTA2 **font rendering**](http://brain.wireos.com/?p=1647)
-* 2010-01: [fork,](https://github.com/u9oqcd4p/OpenGTA2) this looks promising because it actually has blackphoenix' source code with the fonts and everything in it!
+* 2010-01: [fork,](https://github.com/u9oqcd4p/OpenGTA2) this looks promising because it actually has [blackphoenix' original source code](https://github.com/u9oqcd4p/OpenGTA2/tree/41557c6773b5a243ea54f1fa1cfc2b9d87bf2f03) from that time with the fonts and everything in it!
   * german commit messages
   * the fork author tried to get it working on Linux, but noticed later that it already had a `Makefile` included [(related commit message)] (https://github.com/u9oqcd4p/OpenGTA2/commit/f9ce7df13fac2b9d1d48e662637fe5bfd8f9993e). He might have added useful fixes for compiling on Linux, though.
   * includes an [extract script](https://github.com/u9oqcd4p/OpenGTA2/blob/master/gta2/unpack-gta2installer.sh) with both `MD5` and `SHA256` hashes of the official rockstar classic version!
