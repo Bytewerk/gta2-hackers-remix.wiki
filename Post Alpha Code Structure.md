@@ -23,3 +23,5 @@ The `proxy_dll` code, that gets injected into all GTA2.exe instances.
 AutoIt3 code from the `splitscreen_mod` will evolve in some kind of server that executes Windows API commands when it is asked to by the `native` part.
 
 New *meta API* is necessary. It isn't really time critical and should also be easy to parse with AutoIt3, so we'll probably make it text-based.
+
+Note: Maybe it is worth creating a Visual C++ application instead of AutoIt3 code. It would make threads possible, for example and we could re-use more of the C network code. Furthermore this *could* be merged with the menu code into one binary. But this only becomes relevant, when everything else is working already.
