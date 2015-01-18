@@ -26,6 +26,6 @@ The background images consist of a bunch of TGA files in the folder `data/fronte
 
 
 ### Sound files
-blackphoenix wrote a simple C program that converts GTA2 sound files to the WAV format: [std2wav](https://github.com/u9oqcd4p/OpenGTA2/blob/41557c6773b5a243ea54f1fa1cfc2b9d87bf2f03/tools/sdt2wav/sdt2wav.cpp)
+blackphoenix wrote a simple C program that converts GTA2 sound files to the WAV format: [sdt2wav](https://github.com/u9oqcd4p/OpenGTA2/blob/41557c6773b5a243ea54f1fa1cfc2b9d87bf2f03/tools/sdt2wav/sdt2wav.cpp)
 
 After verifying that this program works, we should be able to load GTA2 sounds on-the-fly and play them directly with SDL2. [Here's](https://gist.github.com/armornick/3447121) some code to play WAV files from a buffer in SDL2.
