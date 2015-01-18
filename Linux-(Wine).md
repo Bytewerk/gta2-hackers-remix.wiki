@@ -1,5 +1,7 @@
 Here are some notes on getting the mod working with Linux. Also have a look at [splitscreen_wine.sh](https://github.com/Bytewerk/gta2-hackers-remix/blob/master/splitscreen_mod/splitscreen_wine.sh).
 
+Wine is **officially supported** since version `0.3.1-splitscreen_mod`!
+
 # GTA2 Wine installation
 * install winetricks and run: `winetricks -q directplay vb6run`
 * install [Vike's GTA2](http://gtamp.com/gta2/)
