@@ -23,3 +23,9 @@ The background images consist of a bunch of TGA files in the folder `data/fronte
 
 ### Other graphics
 `data/fstyle.sty` also contains the image for a red circle with a white border, that gets used to select the city you're playing in single player mode ([screenshot](http://static.giantbomb.com/uploads/original/11/112562/1668724-menu.jpg)). So we'll also need this.
+
+
+### Sound files
+blackphoenix wrote a simple C program that converts GTA2 sound files to the WAV format: [std2wav](https://github.com/u9oqcd4p/OpenGTA2/blob/41557c6773b5a243ea54f1fa1cfc2b9d87bf2f03/tools/sdt2wav/sdt2wav.cpp)
+
+After verifying that this program works, we should be able to load GTA2 sounds on-the-fly and play them directly with SDL2. [Here's](https://gist.github.com/armornick/3447121) some code to play WAV files from a buffer in SDL2.
