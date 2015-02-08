@@ -19,13 +19,14 @@ Height: 22
 You can use the [STY Tool](http://gtamp.com/gta2/tools/) to view the file.
 
 ### Background Graphics
-The background images consist of a bunch of TGA files in the folder `data/frontend/`. The logical choice would be to use SDL_image to load them, but it loads wrong colors [(bugreport)](https://bugzilla.libsdl.org/show_bug.cgi?id=2840). If this doesn't get fixed, we either have to fix it ourselves, use another library or re-implement TGA parsing from scratch (specific to the TGAs from this folder).
+The background images consist of a bunch of TGA files in the folder `data/frontend/`. Code has already been implemented to load them with `SDL_image`. The colors are swapped, because of an [upstream bug](https://bugzilla.libsdl.org/show_bug.cgi?id=2840), but there's workaround code until they fix it.
+
 
 ### Other graphics
 `data/fstyle.sty` also contains the image for a red circle with a white border, that gets used to select the city you're playing in single player mode ([screenshot](http://static.giantbomb.com/uploads/original/11/112562/1668724-menu.jpg)). So we'll also need this.
 
 
 ### Sound files
-blackphoenix wrote a simple C program that converts GTA2 sound files to the WAV format: [sdt2wav](https://github.com/u9oqcd4p/OpenGTA2/blob/41557c6773b5a243ea54f1fa1cfc2b9d87bf2f03/tools/sdt2wav/sdt2wav.cpp)
+Black_Phoenix wrote a simple C program that converts GTA2 sound files to the WAV format: [sdt2wav](https://github.com/u9oqcd4p/OpenGTA2/blob/41557c6773b5a243ea54f1fa1cfc2b9d87bf2f03/tools/sdt2wav/sdt2wav.cpp)
 
-After verifying that this program works, we should be able to load GTA2 sounds on-the-fly and play them directly with SDL2. [Here's](https://gist.github.com/armornick/3447121) some code to play WAV files from a buffer in SDL2.
+It works pretty well and the author allows using his source code for this mod, so it has been added.
