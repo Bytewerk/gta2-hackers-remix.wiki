@@ -6,7 +6,7 @@ Here's a list of related OSS projects that we might be able to borrow some code 
 
 ### OSS Projects
 #### OpenGTA2 (aka OpenGBH)
-*blackphoenix' full remake of GTA2, on an entirely new engine, with new graphics and entirely different physics, but with a bigger feature set. Supports use of graphics created by the community, or importing them from the original game.*
+*Black_Phoenix' full remake of GTA2, on an entirely new engine, with new graphics and entirely different physics, but with a bigger feature set. Supports use of graphics created by the community, or importing them from the original game.*
 
 * C, C++, Lua
 * [dev blog](http://brain.wireos.com/?tag=opengta2) *worth reading, there's a link for older entries on the top left*
