@@ -1,6 +1,6 @@
 ### What would be useful
 *Items from this list might be easy to add with existing OSS projects*
-* Loading images from the original game data for the new awesome fullscreen SDL menu (fonts!), that can be controlled with a gamepad
+* Loading images from the original game data for the [awesome new fullscreen SDL menu](https://github.com/Bytewerk/gta2-hackers-remix/wiki/Menu) (fonts!), that can be controlled with a gamepad
 * Creating a great map selection menu with preview images / live renderings? of the maps :>
 
 ### Projects
