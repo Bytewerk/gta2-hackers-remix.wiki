@@ -1,7 +1,7 @@
-### Useful stuff
+### What would be useful
+*Items from this list might be easy to add with existing OSS projects*
 * Loading images from the original game data for the new awesome fullscreen SDL menu (fonts!), that can be controlled with a gamepad
 * Creating a great map selection menu with preview images / live renderings? of the maps :>
-* [official docs](http://gtamp.com/GTA2/gta2formats.zip) from DMA of the sty file-format (font sprites are in such sty-files)
 
 ### OSS Projects
 #### OpenGTA2 (aka OpenGBH)
@@ -21,6 +21,7 @@
 * 2015-01: Black_Phoenix gave robotanarchy permission to re-use his code in G2HR, and license it under the GPLv2. Thanks a lot!
 
 #### Others
+* [official docs](http://gtamp.com/GTA2/gta2formats.zip) from DMA of the sty file-format (font sprites are in such sty-files)
 * [GTA2 Game Hunter](http://gtamp.com/forum/viewtopic.php?t=8)
 * [gta2net](http://code.google.com/p/gta2net/)
 * [GTAMP Tools Collection](http://gtamp.com/gta2/tools/) - some of them are OSS
