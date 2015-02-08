@@ -3,7 +3,7 @@
 * Loading images from the original game data for the new awesome fullscreen SDL menu (fonts!), that can be controlled with a gamepad
 * Creating a great map selection menu with preview images / live renderings? of the maps :>
 
-### OSS Projects
+### Projects
 #### OpenGTA2 (aka OpenGBH)
 *Black_Phoenix' full remake of GTA2, on an entirely new engine, with new graphics and entirely different physics, but with a bigger feature set. Supports use of graphics created by the community, or importing them from the original game.*
 
