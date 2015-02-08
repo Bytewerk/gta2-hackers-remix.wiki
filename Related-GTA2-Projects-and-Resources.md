@@ -1,8 +1,7 @@
-Here's a list of related OSS projects that we might be able to borrow some code from.
-
 ### Useful stuff
 * Loading images from the original game data for the new awesome fullscreen SDL menu (fonts!), that can be controlled with a gamepad
 * Creating a great map selection menu with preview images / live renderings? of the maps :>
+* [official docs](http://gtamp.com/GTA2/gta2formats.zip) from DMA of the sty file-format (font sprites are in such sty-files)
 
 ### OSS Projects
 #### OpenGTA2 (aka OpenGBH)
@@ -17,9 +16,9 @@ Here's a list of related OSS projects that we might be able to borrow some code 
   * includes an [extract script](https://github.com/u9oqcd4p/OpenGTA2/blob/master/gta2/unpack-gta2installer.sh) with both `MD5` and `SHA256` hashes of the official rockstar classic version!
   * font code is written in C++, not in C. Maybe it is worth rewriting it?
   * in the menu we should probably use the original GTA2 menu fonts, instead of the ingame fonts. These aren't supported by opengta2, so we should probably write the code from scratch, but use the opengta2 code as reference.
-  * the sty file-format (font-sprites are in there!) is [well documented](http://gtamp.com/GTA2/gta2formats.zip), so we probably won't need the OpenGTA2 source at all.
 * 2010-05: [source analysis](https://www.openhub.net/p/opengta2) with a broken SVN link
 * 2011-09: [most recent source](http://dev.wireos.com/hg/opengbh/) - a full rewrite that doesn't contain the font code and only has `8` commits :-\
+* 2015-01: Black_Phoenix gave robotanarchy permission to re-use his code in G2HR, and license it under the GPLv2. Thanks a lot!
 
 #### Others
 * [GTA2 Game Hunter](http://gtamp.com/forum/viewtopic.php?t=8)
