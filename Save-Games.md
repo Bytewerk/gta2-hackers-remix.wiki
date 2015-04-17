@@ -1,4 +1,4 @@
-To replicate the original GTA2 menu, we'll need to be able to display some information about the players, and also the highscore files. All of them are located in the `player` folder in the `GTA2`-path.
+To replicate the original GTA2 menu, we'll need to be able to display some information about the players, and also the highscore files. All of them are located in the `player` folder in the GTA2-path.
 
 ## Files
 
