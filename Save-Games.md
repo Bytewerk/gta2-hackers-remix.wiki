@@ -3,11 +3,11 @@ To replicate the original GTA2 menu, we'll need to be able to display some infor
 ## Files
 
 #### hiscores.hsc
-Format:
+Score Entry:
 ```
-16 bytes PLAYER_NAME (0x00 after each letter => 8 letters)
-08 bytes ????
-repeat!
+01-16 PLAYER_NAME (0x00 after each letter => 8 letters)
+??-20 SCORE / 1000
+21-23 ???
 ```
 
 
