@@ -3,7 +3,13 @@ To replicate the original GTA2 menu, we'll need to be able to display some infor
 ## Files
 
 #### hiscores.hsc
-We'll need that.
+Format:
+```
+16 bytes PLAYER_NAME (0x00 after each letter => 8 letters)
+08 bytes ????
+repeat!
+```
+
 
 #### plyslot*.dat
 I guess the player names are stored here.
