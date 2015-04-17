@@ -8,7 +8,7 @@ Score Entry:
 ```
 00-15 PLAYER_NAME (0x00 after each letter => 8 letters)
 16-19 ???
-20 SCORE / 1000
+20 SCORE / 1000 / 8 * 5 (wait what?)
 21-23 ???
 ```
 
