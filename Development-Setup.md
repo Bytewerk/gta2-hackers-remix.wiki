@@ -39,6 +39,7 @@ To make this mod happen, we need to set up and control (that is, automating GUI 
 * Grab and install the latest [AutoIt3](https://www.autoitscript.com/site/autoit/downloads/) and (only on Windows, as it doesn't work in *Wine*) their [advanced  SciTE Editor](https://www.autoitscript.com/site/autoit-script-editor/downloads/)
 * Start up AutoIt3's SciTE editor and begin hacking on the .au3 files
 * Start `splitscreen_mod.au3` / `meta.au3` (post-alpha branch) to run the mod (or press `F5` when the file is open)
+* Developing on Linux can be done with Geany ([syntax highlighting file](https://gist.github.com/robotanarchy/dcc399645e4f36be5de7))
 
 ### Visual Studio 2013
 *Not tested with Wine.*
