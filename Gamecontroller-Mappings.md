@@ -1,6 +1,6 @@
 This page is work in progress.
 ### Buttons
-derivated from [SDL_GameControllerButton](http://wiki.libsdl.org/SDL_GameControllerButton):
+directly derivated from [SDL_GameControllerButton](http://wiki.libsdl.org/SDL_GameControllerButton):
 ```
 A
 B
@@ -16,4 +16,18 @@ DPAD_UP
 DPAD_DOWN
 DPAD_LEFT
 DPAD_RIGHT
+```
+
+### Triggers and Axes
+```
+LEFTTRIGGER
+RIGHTTRIGGER
+LEFTSTICK_UP
+LEFTSTICK_DOWN
+LEFTSTICK_LEFT
+LEFTSTICK_RIGHT
+RIGHTSTICK_UP
+RIGHTSTICK_DOWN
+RIGHTSTICK_LEFT
+RIGHTSTICK_RIGHT
 ```
