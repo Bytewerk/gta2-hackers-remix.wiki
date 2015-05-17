@@ -6,8 +6,6 @@ A
 B
 X
 Y
-BACK
-START
 LEFTSTICK
 RIGHTSTICK
 LEFTSHOULDER
@@ -17,6 +15,10 @@ DPAD_DOWN
 DPAD_LEFT
 DPAD_RIGHT
 ```
+
+Reserved buttons:
+`START`: Shows the "Is that it?" quitter's dialog
+`BACK`: Switch the controller layout
 
 ### Triggers and Axes
 ```
