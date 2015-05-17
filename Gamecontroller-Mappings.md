@@ -17,8 +17,8 @@ DPAD_RIGHT
 ```
 
 Reserved buttons:
-* `START`: Shows the "Is that it?" quitter's dialog
-* `BACK`: Switch the controller layout
+* `BACK`: Shows the "Is that it?" quitter's dialog
+* `START`: Switch the controller layout
 
 ### Triggers and Axes
 ```
