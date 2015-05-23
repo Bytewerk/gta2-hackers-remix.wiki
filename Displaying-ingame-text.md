@@ -1,3 +1,5 @@
+_Shorturl: http://git.io/g2hr-esc-text_
+
 The description that follows is a very hackish method to display text inside a running GTA2 game. It has not been tested very much and may not even work at all. If you have a better way, please share it.
 
 
@@ -22,4 +24,3 @@ The address isn't clear either. But at least for the english text it seems to be
 `0x03bbabb2 + n * 0x00010000`
 
 We simply try `-50 ... 50` for `n` and hope that we find it there.
-
