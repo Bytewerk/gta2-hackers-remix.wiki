@@ -8,6 +8,6 @@ Second approach would be: change the wine theme, so it doesn't display borders (
 CaptionHeight=0
 CaptionWidth=0
 BorderWidth=0
-
-
+...
 ```
+It doesn't get smaller than a minimum size :/
