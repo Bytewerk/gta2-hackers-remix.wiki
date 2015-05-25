@@ -1,5 +1,5 @@
 ## A
-The most simple way: modifying the window properties with autoit3:
+The simplest way: modifying the window properties with autoit3:
 ```autoit3
 #include <WinAPI.au3>
 #include <WindowsConstants.au3> 
