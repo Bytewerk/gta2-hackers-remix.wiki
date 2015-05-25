@@ -3,19 +3,19 @@ The alpha versions work stable in their limited proof-of-concept like feature se
 ## old structure (up to 0.3.x)
 * gamepad_glue
   * proxy_dll *(C++)*
-  * sdl_controller_code *(C)*
+  * sdl_controller_code *(C99)*
 * splitscreen_mod *(AutoIt3)*
 
 ## new components
-#### native (SDL2, C)
+#### native (SDL2, C99)
 To get proper controller support on Windows *and* Linux, the SDL controller code must run natively. In the new design, this will become the `native` component, that also talks to all other components below (via their very own APIs, over TCP sockets).
-#### menu (SDL2, C, win32)
+#### menu (SDL2, C99, win32)
 Fullscreen menu with controller support. It will only be provided as `win32` executable, so it can run in the same Wine virtual desktop on Linux.
 
 SDL2 will create the menu window. It is possible to merge the GTA2 windows into that SDL2 window when the game starts, without even showing another window! It will just look like one application :)
 
 A new *menu API* that will have a similar design to the *injected API* will be necessary.
-#### injected (C++, win32)
+#### injected (C99, win32)
 The `proxy_dll` code, that gets injected into all GTA2.exe instances.
 
 *Injected API* is already available in the alpha.
