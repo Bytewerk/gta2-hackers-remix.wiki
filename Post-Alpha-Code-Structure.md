@@ -7,6 +7,9 @@ The alpha versions work stable in their limited proof-of-concept like feature se
 * splitscreen_mod *(AutoIt3)*
 
 ## new components
+
+Update: all components are working together now and can be cross-compiled from Linux without any IDE! (Wine is used for the AutoIt3 compiler though)
+
 #### native (SDL2, C99)
 To get proper controller support on Windows *and* Linux, the SDL controller code must run natively. In the new design, this will become the `native` component, that also talks to all other components below (via their very own APIs, over TCP sockets).
 #### menu (SDL2, C99, win32)
@@ -23,5 +26,3 @@ The `proxy_dll` code, that gets injected into all GTA2.exe instances.
 AutoIt3 code from the `splitscreen_mod` will evolve in some kind of server that executes Windows API commands when it is asked to by the `native` part.
 
 New *meta API* is necessary. It isn't really time critical and should also be easy to parse with AutoIt3, so we'll probably make it text-based.
-
-Note: Maybe it is worth creating a Visual C++ application instead of AutoIt3 code. It would make threads possible, for example and we could re-use more of the C network code. Furthermore this *could* be merged with the menu code into one binary. But this only becomes relevant, when everything else is working already.
