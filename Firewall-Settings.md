@@ -6,4 +6,4 @@ You'll need to allow the following programs from the G2HR-bin-folder to host and
 
 If you can't get it to work, please report a [bug](https://github.com/Bytewerk/gta2-hackers-remix/issues).
 
-More information about why these components are needed and what each of them does can be found [here](https://github.com/Bytewerk/gta2-hackers-remix/wiki/Post-Alpha-Code-Structure)
+More information about why these components are needed and what each of them does can be found [here.](https://github.com/Bytewerk/gta2-hackers-remix/wiki/Post-Alpha-Code-Structure)
