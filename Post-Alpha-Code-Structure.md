@@ -12,7 +12,7 @@ A new *menu API* that will have a similar design to the *injected API* will be n
 The `proxy_dll` code, that gets injected into all GTA2.exe instances.
 
 *Injected API* is already available in the alpha.
-#### meta (AutoIt3, win32): g2hr_meta.exe
+#### meta (AutoIt3, win32): g2hr.exe
 AutoIt3 code from the `splitscreen_mod` will evolve in some kind of server that executes Windows API commands when it is asked to by the `native` part.
 
 New *meta API* is necessary. It isn't really time critical and should also be easy to parse with AutoIt3, so we'll probably make it text-based.
