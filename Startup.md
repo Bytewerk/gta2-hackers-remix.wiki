@@ -19,10 +19,11 @@ The idea is now to use different execution paths for Windows and Linux:
 
 ##### Linux
 ```
-g2hr.sh -> native -> wine_wrapper.sh -> meta -> menu
+g2hr.sh -> (preparation code) -> native
+                              -> meta -> menu
 ```
-* `g2hr.sh` prepares the wine prefix, that includes installing the necessary libraries (without winetricks?) and setting the wallpaper to black
-* `wine_wrapper.sh` starts the virtual wine desktop
+* `g2hr.sh` prepares the wine prefix, that includes installing the necessary libraries (without winetricks in the future?) and setting the wallpaper to black
+* meta and menu get started in a wine virtual desktop
 
 
 ##### Windows
