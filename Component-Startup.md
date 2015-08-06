@@ -32,6 +32,6 @@ meta -> native
 ```
 Meta starts native and menu both at the same time. After that, menu tries to connect to the native component each 50ms or so, and the meta component tries to connect to the menu at the same interval. After a short time, both connections should be established and the mod is ready to go.
 
-Nice sideffect: startup may be a bit faster due to parallelization :)
+Nice side-effect: startup may be a bit faster due to parallelization :)
 
 As meta is written in AutoIt, with RunWait no commandline prompt will appear (or at least we can hide it easily!)
