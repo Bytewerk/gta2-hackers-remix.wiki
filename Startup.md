@@ -35,4 +35,4 @@ Meta starts native and menu both at the same time. After that, menu tries to con
 
 Nice side-effect: startup may be a bit faster due to parallelization :)
 
-As meta is written in AutoIt, with RunWait no commandline prompt will appear (or at least we can hide it easily!)
+As meta is written in AutoIt, with RunWait no commandline prompt will appear.
