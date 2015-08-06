@@ -1,7 +1,7 @@
 ## components (>=0.4)
 All components are working together now and can be cross-compiled from Linux without any IDE! (Wine is used for the AutoIt3 compiler though)
 
-#### native (SDL2, C99): g2hr.exe / g2hr.bin
+#### native (SDL2, C99): g2hr_native.exe / g2hr_native.bin
 To get proper controller support on Windows *and* Linux, the SDL controller code must run natively. In the new design, this will become the `native` component, that also talks to all other components below (via their very own APIs, over TCP sockets).
 #### menu (SDL2, C99, win32): g2hr_menu.exe
 Fullscreen menu with controller support. It will only be provided as `win32` executable, so it can run in the same Wine virtual desktop on Linux.
@@ -16,6 +16,9 @@ The `proxy_dll` code, that gets injected into all GTA2.exe instances.
 AutoIt3 code from the `splitscreen_mod` will evolve in some kind of server that executes Windows API commands when it is asked to by the `native` part.
 
 New *meta API* is necessary. It isn't really time critical and should also be easy to parse with AutoIt3, so we'll probably make it text-based.
+
+#### linux scripts (g2hr.sh, g2hr_wine_wrapper.sh)
+Prepare the wine prefix, and start it.
 
 ## old structure (up to 0.3.x)
 * gamepad_glue
