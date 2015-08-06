@@ -1,8 +1,5 @@
 _Shorturl: http://git.io/g2hr-esc-text_
 
-The description that follows is a very hackish method to display text inside a running GTA2 game. It has not been tested very much and may not even work at all. If you have a better way, please share it.
-
-
 ### Escape-Text
 When playing GTA2, the user can press `ESC` to leave the game. The following confirmation text gets displayed:
 ```
@@ -15,7 +12,14 @@ Press the ESC key to resume play.
 The exe file can be modified to always show this quit text. At `0xD8725` (Vike's GTA2.exe that we require for G2HR, `0xC8725` in the original GTA2.exe) is a `JMP` instruction, that gets executed when the `ESC`-key has not been pressed yet. We can `NOP` this instruction by writing 6x`0x90` at this address and the text will always get displayed. In the `post-alpha` branch, the function `rpc_apply_always_show_esc_dialog_hack()` takes care of this (in `rpc/rpc.c`).
 
 
-#### Change the displayed text
+#### Change the displayed text (good method)
+Since the bad method below worked with an offset, that only worked on 2 computers in wine, a new method was necessary. This time, a pointer for the start of the string table index and the offset, where the actual strings begin, was found. The string table is like in the `GXT`-files, except that they use absolute pointers. So we iterate through the string table and replace the pointers from `quit1`, `quit2`, `quit3` with space that we have allocated in the dll. This way we can use larger text than in the translation, and it works with every language file (although the new menu will be in english for now).
+
+To make it safer, while switching the pointer addresses, the main thread gets stopped and resumed.
+All this happens so fast, that is not noticable by the user.
+
+
+#### Change the displayed text (old, bad method)
 GTA2 shows the `quit1`, `quit2` and `quit3` messages from the loaded `GXT` file in these three lines. The obvious way to change it would be modifying the GXT file. However, we want to display text dynamically!
 
 When the injected DLL gets loaded, the text has not been loaded yet. We try to access the text in a loop (checking with `IsBadReadPtr()`, then comparing the text), until we can read it.
