@@ -8,7 +8,7 @@ Problems:
 * On Linux, we'll need a seperate script for preparing the `WINEPREFIX` - right now native waits 20s for the menu component to connect to the TCP socket and shuts down if that doesn't happen (and 20s is not enough to prepare a wine prefix)
 * On Windows, the following code was used to start programs:
 ```C
-system("start bin/g2ghr_menu.exe");
+system("start bin/g2hr_menu.exe");
 ```
 Turns out that, when using this code, a commandline windows appears for a second. This doesn't really look streamlined. Even with `CreateProcess` (Windows API) it wouldn't work right, and before we spend too much time on this, let's take another approach.
 
