@@ -17,8 +17,8 @@ AutoIt3 code from the `splitscreen_mod` will evolve in some kind of server that 
 
 New *meta API* is necessary. It isn't really time critical and should also be easy to parse with AutoIt3, so we'll probably make it text-based.
 
-#### linux scripts (g2hr.sh, g2hr_wine_wrapper.sh)
-Prepare the wine prefix, and start it.
+#### linux scripts (g2hr.sh)
+Prepare the wine prefix, and start up a wine virtual desktop.
 
 ## old structure (up to 0.3.x)
 * gamepad_glue
