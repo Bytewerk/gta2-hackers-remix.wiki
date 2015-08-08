@@ -10,7 +10,7 @@ g2hr.sh [width] [height]
 
 For example:
 ```
-g2hr.sh 640 480
+g2hr.sh 1280 960
 ```
 When you disable the fullscreen mode and do not specify `width` and `height`, it will fall back to `640x480`.
 
