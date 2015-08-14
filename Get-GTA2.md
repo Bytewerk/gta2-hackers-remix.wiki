@@ -15,5 +15,5 @@ e5d81555bfa7a69fb997c44bc08e9e6a3542cc69a198f12441d8c180e1cfdb4751eafe15c69d7fbb
 bb25558cfdf91830c2cb0fe59f302bd6ff748d8aa3c46f7961058cc6659fd58be9688ddacf757885c43e72deb14bd4601679127613420aafcf94f21587fea708  GTA2_README.TXT
 ```
 
-### gta-mp version
-The excellent GTA2-MP version is not supported, as it intentionally is optimized for size and doesn't have the menu songs for example. G2HR tries to use all the game's ressources, so it needs them (and will not run otherwise). Also Vike the Hube's patch gets applied in G2HR automatically.
+### GTA-MP version
+The excellent GTA-MP version is not supported, as it intentionally is optimized for size and doesn't have the menu songs for example. G2HR tries to use all the game's ressources, so it needs them (and will not run otherwise). Also Vike the Hube's patch gets applied in G2HR automatically.
