@@ -1,5 +1,5 @@
 ## gta2 mirrors
-Rockstar Games has published GTA2 for free, but their official mirror [is offline](https://support.rockstargames.com/hc/en-us/articles/200147976-Unavailability-of-Rockstar-Classics-downloads) for quite a while now. The internet doesn't forget, so just pick a mirror. **Do not run the official installer, just extract the zip file, start the G2HR installer again and point it to GTA2.exe!**
+Rockstar Games has published GTA2 for free, but their official mirror [is offline](https://support.rockstargames.com/hc/en-us/articles/200147976-Unavailability-of-Rockstar-Classics-downloads) for quite a while now. The internet doesn't forget, so just pick a mirror. **After installation, copy all files from the installation path (`c:\Program Files (x86)\Rockstar Games\GTA2\`) in the GTA2 folder inside G2HR (for example: `g2hr-0.4-windows\GTA2\`)!**
 
  * [chip.de](http://www.chip.de/downloads/Grand-Theft-Auto-GTA-2_13015291.html)
 
