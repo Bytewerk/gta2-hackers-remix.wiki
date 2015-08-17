@@ -31,4 +31,5 @@ When you have made something useful, please create a [pull request](https://help
 
 
 ## Other
+  *  Press `F1` in SciTE to open the excellent help file
   *  [AutoIt3 Tutorials](https://www.autoitscript.com/wiki/Tutorials)
