@@ -1,4 +1,6 @@
-# Development Setup
+*This is only relevant for 0.3.x and earlier! Read [[Devlopment Setup]] for above versions!*
+
+# Development Setup (0.3.x and earlier)
 This mod uses a total of three IDEs for different purposes! This page describes how to get all of them up and running, so you can start hacking immediatelly.
 
 ### Common Setup Steps
