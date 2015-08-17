@@ -1,3 +1,7 @@
+# Full Development Setup
+This tutorial is for people who know the C programming language already. If you just want to do some little scripting on G2HR in Windows, read the [[AutoIt Notes]] instead.
+
+
 Starting with version 0.4, the meta-mod gets fully cross-compiled from Linux. It might also be possible from windows, but that will require some work. You should have some decent knowledge about GCC/MinGW and C, before you try this. Here are some notes to get you started:
 
 ## Required dependencies
