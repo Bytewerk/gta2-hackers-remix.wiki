@@ -10,6 +10,9 @@ This one is much easier, try to build it on Linux whenever possible. You could e
 [Arch Linux](https://archlinux.org) is recommended, because optimized `PKGBUILDs` for the required packages already exist in the `build` folder (other `PKGBUILDs` can be obtained from the [AUR](https://aur.archlinux.org)).
 Install all dependencies, then run `make` in the build tree and start hacking on the code and make pull requests!
 
+##### native AutoIt3 syntax highlighting
+The Autoit-SciTE doesn't really run well in wine, so you better use a native editor for hacking on the AutoIt3 scripts. Add your own syntax highlighting files here:
+* [Geany](https://gist.github.com/robotanarchy/dcc399645e4f36be5de7)
 
 ## Windows Notes
 This hasn't been tried yet, but it should be possible to build the mod from within Windows with [MSYS2](https://msys2.github.io/), because it uses Arch Linux' `pacman` package-manager, which means that you can use the `PKGBUILDs` from the source tree (in the `build`-folder). Try to build and install all dependencies (you might need to grab some from the [AUR](https://aur.archlinux.org)) and then run `make` inside the root folder of the source tree.
