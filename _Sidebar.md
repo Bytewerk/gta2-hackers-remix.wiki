@@ -15,6 +15,7 @@
 * [[Development-Setup]]
 * [[Startup]]
 * [[Hiding-Game-Window-Borders-In-Wine]]
+* [Rumble](https://github.com/Bytewerk/gta2-hackers-remix/wiki/0x665770-Rumble-Byte)
 * [[Displaying-ingame-text]]
 * [[Menu]]
 * [[Related-GTA2-Projects-and-Resources]]
