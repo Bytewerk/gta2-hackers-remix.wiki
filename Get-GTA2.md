@@ -8,6 +8,7 @@ Rockstar Games has published GTA2 for free, but their official mirror [is offlin
 #### adding mirrors
 Feel free to add good mirrors to this list, but please make sure that the download matches the hashes below and doesn't contain additional crap like downloaders and toolbars! The [G2HR installer](https://github.com/Bytewerk/gta2-hackers-remix/wiki/G2HR-Windows-Installer) will perform a checksum validation (not finished yet in G2HR 0.4).
 
+The only supported version is `9.6.0.0`.
 ```
 # sha512 sums
 4377285b70b101c70d401b8addfbfb4d7639825d46e81d127ca8a6c83ef97bcc060610447abeb166718eed1dee27172a955e3cf2cac015bb813537cb6b7d3764  GTA2INSTALLER.ZIP
