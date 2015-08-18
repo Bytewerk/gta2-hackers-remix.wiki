@@ -1,4 +1,4 @@
-## components (>=0.4)
+## components (>=0.4.x)
 All components are working together now and can be cross-compiled from Linux without any IDE! (Wine is used for the AutoIt3 compiler though)
 
 #### native (SDL2, C99): g2hr_native.exe / g2hr_native.bin
