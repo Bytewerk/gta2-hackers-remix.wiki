@@ -1,4 +1,3 @@
-This page is work in progress.
 ### Buttons
 directly derivated from [SDL_GameControllerButton](http://wiki.libsdl.org/SDL_GameControllerButton):
 ```
