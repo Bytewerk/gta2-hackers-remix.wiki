@@ -1,3 +1,5 @@
+*feel free to expand this and other wiki pages*
+
 ### Buttons
 directly derivated from [SDL_GameControllerButton](http://wiki.libsdl.org/SDL_GameControllerButton):
 ```
