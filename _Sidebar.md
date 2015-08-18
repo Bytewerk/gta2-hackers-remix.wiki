@@ -2,16 +2,16 @@
 
 ### For users
 * [README.txt](https://github.com/Bytewerk/gta2-hackers-remix/blob/master/README.txt)
-* [[Get-GTA2]]
-* [[Firewall-Settings]]
-* [[G2HR-Video-Setup]]
+* [Get GTA2](https://github.com/Bytewerk/gta2-hackers-remix/wiki/Get-GTA2)
+* [Firewall Settings](https://github.com/Bytewerk/gta2-hackers-remix/wiki/Firewall-Settings)
+* [Video Setup](https://github.com/Bytewerk/gta2-hackers-remix/wiki/G2HR-Video-Setup)
 * [[Gamecontroller-Mappings]]
 
 
 ### For developers
 * [HACKING](https://github.com/Bytewerk/gta2-hackers-remix/blob/master/HACKING)
-* [[AutoIt-Notes]] (Beginner's guide to hacking on the AutoIt3 code)
-* [[Post-Alpha-Code-Structure]]
+* [Beginner's Guide to the AutoIt3 Code](https://github.com/Bytewerk/gta2-hackers-remix/wiki/AutoIt-Notes)
+* [Code Structure](https://github.com/Bytewerk/gta2-hackers-remix/wiki/Post-Alpha-Code-Structure)
 * [[Development-Setup]]
 * [[Startup]]
 * [[Hiding-Game-Window-Borders-In-Wine]]
