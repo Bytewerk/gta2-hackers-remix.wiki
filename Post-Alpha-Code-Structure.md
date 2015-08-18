@@ -1,5 +1,5 @@
 ## components (>=0.4.x)
-All components are working together now and can be cross-compiled from Linux without any IDE! (Wine is used for the AutoIt3 compiler though)
+All components are working together now and can be cross-compiled from Linux without any IDE (wine is used for the AutoIt3 compiler though)! See also: [[Startup]] code.
 
 #### native (SDL2, C99): g2hr_native.exe / g2hr_native.bin
 To get proper controller support on Windows *and* Linux, the SDL controller code must run natively. In the new design, this will become the `native` component, that also talks to all other components below (via their very own APIs, over TCP sockets).
