@@ -1,4 +1,4 @@
-*feel free to expand this and other wiki pages*
+*feel free to expand this and other wiki articles*
 
 ### Buttons
 directly derivated from [SDL_GameControllerButton](http://wiki.libsdl.org/SDL_GameControllerButton):
