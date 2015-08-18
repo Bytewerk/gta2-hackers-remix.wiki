@@ -1,6 +1,9 @@
-Articles in the sidebar are sorted by relevance, the top ones are worth reading most. Feel free to expand the wiki!
+# GTA2: Hacker's Remix Wiki
+Look at the sidebar on the right, it contains all important articles. The most important ones are at the top - feel free to expand the wiki!
 
-### Obsolete Articles (kept for reference)
+
+
+##### Obsolete Articles (kept for reference)
 * [[Offsets-in-STY-files]] *sty loading is fully implemented*
 * [[0x665770-Rumble-Byte]]
 * [[Development-Setup-(0.3.x-and-earlier)]]
