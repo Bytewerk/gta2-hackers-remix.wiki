@@ -1,6 +1,6 @@
 Documentation, of how the [four components](https://github.com/Bytewerk/gta2-hackers-remix/wiki/Post-Alpha-Code-Structure) get started.
 
-#### Original design
+#### Original design (somewhere between 0.3.x and 0.4.0)
 ```
 native -> (wine_wrapper.sh on Linux only) -> menu -> meta
 ```
@@ -13,7 +13,7 @@ system("start bin/g2hr_menu.exe");
 Turns out that, when using this code, a commandline windows appears for a second. This doesn't really look streamlined. Even with `CreateProcess` (Windows API) it wouldn't work right, and before we spend too much time on this, let's take another approach.
 
 
-#### New execution paths
+#### New execution paths (0.4.x)
 The idea is now to use different execution paths for Windows and Linux:
 
 
