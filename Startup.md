@@ -22,7 +22,7 @@ The idea is now to use different execution paths for Windows and Linux:
 g2hr.sh -> (preparation code) -> native
                               -> meta -> menu
 ```
-* `g2hr.sh` prepares the wine prefix, that includes installing the necessary libraries (without winetricks in the future?) and setting the wallpaper to black
+* [`g2hr.sh`](https://github.com/Bytewerk/gta2-hackers-remix/blob/master/bin/g2hr.sh) prepares the wine prefix, that includes installing the necessary libraries (without winetricks in the future?) and setting the wallpaper to black
 * meta and menu get started in a wine virtual desktop
 
 
