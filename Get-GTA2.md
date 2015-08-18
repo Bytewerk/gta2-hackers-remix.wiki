@@ -1,6 +1,10 @@
 ## gta2 mirrors
 Rockstar Games has published GTA2 for free, but their official mirror [is offline](https://support.rockstargames.com/hc/en-us/articles/200147976-Unavailability-of-Rockstar-Classics-downloads) for quite a while now. The internet doesn't forget, so just pick a mirror. **After installation, copy all files from the installation path (`c:\Program Files (x86)\Rockstar Games\GTA2\`) in the GTA2 folder inside G2HR (for example: `g2hr-0.4-windows\GTA2\`)!**
 
+
+# latest official version
+This one is recommended, because it contains the menu songs in `/data/GTAudio/A.wav` (and `D.wav`).
+
  * [chip.de](http://www.chip.de/downloads/Grand-Theft-Auto-GTA-2_13015291.html)
 
 
@@ -17,4 +21,4 @@ bb25558cfdf91830c2cb0fe59f302bd6ff748d8aa3c46f7961058cc6659fd58be9688ddacf757885
 ```
 
 #### GTA-MP version
-The excellent GTA-MP version is not supported, as it intentionally is optimized for size and doesn't have the menu songs for example. G2HR tries to use all the game's ressources, so it needs them (and will not run otherwise). Also Vike the Hube's patch gets applied in G2HR automatically.
+The excellent GTA-MP version is also supported in G2HR `0.4.1` and above, though it does not have the menu songs. If you use Rockstar's latest version, Vike the Hube's patch gets applied in G2HR automatically.
