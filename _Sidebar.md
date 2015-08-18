@@ -1,3 +1,5 @@
+*patches welcome!*
+
 ### For users
 * [README.txt](https://github.com/Bytewerk/gta2-hackers-remix/blob/master/README.txt)
 * [[Get-GTA2]]
