@@ -1,8 +1,8 @@
-You'll need to allow the following programs from the G2HR-bin-folder to host and connect to localhost:
-* g2hr_meta.exe
+You'll need to allow the following programs (most are in the `bin` folder) to host and connect to localhost:
+* g2hr_native.exe (g2hr_native.bin on Linux)
 * g2hr_menu.exe
-* g2hr.exe (g2hr.bin on Linux)
-* Player1.exe `...` Player6.exe *(TODO: specify exact path and name here)*
+* g2hr.exe
+* G2HR_Player1.exe `...` G2HR_Player6.exe
 
 If you can't get it to work, please report a [bug](https://github.com/Bytewerk/gta2-hackers-remix/issues).
 
